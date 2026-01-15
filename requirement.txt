@@ -1,0 +1,15 @@
+pandas
+psycopg2
+openpyxl
+sqlalchemy
+langchain_ollama
+qdrant_client
+langchain_text_splitters
+python-dotenv
+rapidfuzz
+spellchecker
+langchain-core
+uvicorn
+fastapi
+langchain
+faiss-cpu
